@@ -1,39 +1,55 @@
-# Task 6 – Data Visualizations
+# Customer Churn Analysis and Prediction
 
 ## Project Overview
-This task focuses on creating different visualizations using Python to understand customer data and identify useful patterns in customer churn.
+This project focuses on analyzing customer churn using Python. The objective is to understand customer behavior, identify factors influencing churn, segment customers, and create meaningful visualizations.
 
-## Dataset
+## Dataset Information
 - Dataset: Telco Customer Churn Dataset
-- Total Records: 7043
+- Total Records: 7,043
 - Total Columns: 21
 
-## Tools and Libraries
+## Tools and Technologies
 - Python
 - Pandas
+- NumPy
 - Matplotlib
 - Seaborn
 
-## Visualizations Created
+## Tasks Completed
 
-### 1. Box Plot
-Analyzes the distribution of customer Monthly Charges and identifies possible outliers.
+### Task 1 – Data Cleaning
+- Checked and handled missing values.
+- Handled 11 missing values in the TotalCharges column.
+- Checked duplicate records.
+- Prepared cleaned and encoded datasets.
 
-### 2. Violin Plot
-Compares Monthly Charges distribution between customers who churned and customers who stayed.
+### Task 2 – Exploratory Data Analysis (EDA)
+- Analyzed customer churn distribution.
+- Studied churn based on contract type and payment method.
+- Explored tenure and monthly charges.
+- Created charts and a correlation heatmap.
 
-### 3. Pair Plot
-Visualizes relationships between Tenure, Monthly Charges, and Total Charges, with Churn status.
+### Task 3 – Customer Segmentation
+- Grouped customers based on tenure.
+- Segmented customers based on monthly charges.
+- Analyzed churn rates across different contract types.
 
-## Project Files
-- `visualizations.py` – Python source code.
-- `cleaned_customer_churn.csv` – Cleaned dataset.
-- `monthly_charges_boxplot.png` – Box plot.
-- `monthly_charges_violinplot.png` – Violin plot.
-- `customer_pairplot.png` – Pair plot.
+### Task 6 – Data Visualization
+- Created a box plot to examine monthly charges.
+- Created a violin plot to compare monthly charges by churn status.
+- Created a pair plot to explore relationships between numerical features.
 
-## Conclusion
-Created three visualizations using Matplotlib and Seaborn to explore customer data and understand patterns related to customer churn.
+## Key Findings
+- Overall customer churn rate: 26.54%.
+- Month-to-month contract customers show a higher churn rate (42.71%).
+- New customers have a higher churn rate (47.44%).
+- Long-term customers have a lower churn rate (11.93%).
+- Customers with higher monthly charges show a higher churn rate.
+
+## Project Outcome
+Completed data cleaning, exploratory data analysis, customer segmentation, and data visualization using Python.
 
 ## Internship
-SaiKet Systems – Data Analysis Internship
+Data Analysis Intern – SaiKet Systems
+
+**Project Status:** Completed
