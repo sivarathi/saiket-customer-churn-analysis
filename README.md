@@ -1,7 +1,7 @@
-# Task 2 – Exploratory Data Analysis (EDA)
+# Task 3 – Customer Segmentation
 
 ## Project Overview
-This task focuses on analyzing the Telco Customer Churn dataset to identify patterns and understand the factors related to customer churn.
+This task focuses on segmenting customers based on tenure, monthly charges, and contract type to understand customer behavior and churn patterns.
 
 ## Dataset Information
 - Dataset: Telco Customer Churn Dataset
@@ -14,30 +14,48 @@ This task focuses on analyzing the Telco Customer Churn dataset to identify patt
 - Matplotlib
 - Seaborn
 
-## Analysis Performed
-- Analyzed overall customer churn distribution.
-- Studied churn based on gender and senior citizen status.
-- Analyzed partner and dependent status.
-- Examined contract types and payment methods.
-- Studied the relationship between tenure and churn.
-- Compared monthly charges and total charges based on churn status.
+## Segmentation Performed
+
+### 1. Tenure-Based Segmentation
+Customers were grouped into three categories:
+- New Customers: 0–12 months
+- Medium-Term Customers: 13–36 months
+- Long-Term Customers: 37–72 months
+
+### 2. Monthly Charges Segmentation
+Customers were divided into three groups based on monthly charges:
+- Low
+- Medium
+- High
+
+### 3. Contract-Based Segmentation
+Customers were analyzed based on:
+- Month-to-month
+- One year
+- Two year
 
 ## Key Findings
-- Total customers: 7043.
-- Customers who churned: 1869.
-- Overall churn rate: 26.54%.
-- Month-to-month contract customers showed a higher churn rate.
-- Customers with shorter tenure were more likely to churn.
-- Electronic check users showed a higher churn rate.
+- New customers showed a higher churn rate of 47.44%.
+- Medium-term customers had a churn rate of 25.54%.
+- Long-term customers had a lower churn rate of 11.93%.
+- High monthly charge customers showed a higher churn rate than low monthly charge customers.
+- Month-to-month contract customers had a higher churn rate compared to yearly contract customers.
 
 ## Visualizations Created
-- Customer churn distribution
-- Contract-wise churn
-- Payment method churn
-- Tenure vs Churn
-- Monthly charges vs Churn
-- Correlation heatmap
-- Senior citizen churn
+- Tenure-based churn rate
+- Monthly charges-based churn rate
+- Contract-based churn rate
 
-## Project Files
-- `eda.py`
+## Output Files
+- `segmentation.py` – Python source code.
+- `cleaned_customer_churn.csv` – Cleaned dataset.
+- `tenure_churn_summary.csv`
+- `monthly_charges_churn_summary.csv`
+- `contract_churn_summary.csv`
+- PNG files – Generated visualizations.
+
+## Conclusion
+Successfully segmented customers using Python and identified customer groups with different churn patterns.
+
+## Internship
+SaiKet Systems – Data Analysis Internship
